@@ -1,0 +1,9 @@
+name: approval-test
+on: workflow_dispatch
+permissions: {}
+jobs:
+  gated:
+    runs-on: ubuntu-latest
+    environment: test
+    steps:
+      - run: echo approved
